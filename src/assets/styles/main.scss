@@ -1,0 +1,76 @@
+// Define theme colors
+$header-height: 65px;
+$primary-color: #ffc107; // A nice, standard yellow
+$primary-color-hover: #e0a800; // A darker yellow for hover effects
+$light-background: #f8f9fa; // Keep the light background for contrast
+
+body {
+  background-color: #f0f2f5;
+}
+
+.sidebar {
+  width: 260px;
+  min-height: 100vh;
+  box-shadow: 0 0 2rem 0 rgba(0, 0, 0, 0.05);
+  transition: margin-left 0.3s ease-in-out;
+  background-color: $light-background !important; // Use the light background
+}
+
+.sidebar-header {
+  height: $header-height;
+  border-bottom: 1px solid #dee2e6;
+}
+
+.top-header {
+  height: $header-height;
+  background-color: #ffffff !important; // Keep top header white
+}
+
+// Update sidebar link colors for the new theme
+.sidebar .nav-link {
+  color: #5a5a5a;
+  font-weight: 500;
+  padding: 0.75rem 1.5rem;
+}
+
+.sidebar .nav-link:hover {
+  color: $primary-color-hover;
+  background-color: #e9ecef;
+}
+
+.sidebar .nav-link.active {
+  color: $primary-color-hover;
+  font-weight: 700;
+  border-left: 4px solid $primary-color;
+  padding-left: calc(1.5rem - 4px);
+}
+
+.sidebar .nav-link .lucide {
+  margin-right: 1rem;
+}
+
+// Optional: Update primary button color to match the theme
+.btn-primary {
+    background-color: $primary-color;
+    border-color: $primary-color;
+}
+
+.btn-primary:hover {
+    background-color: $primary-color-hover;
+    border-color: $primary-color-hover;
+}
+
+.login-page-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; // Ensure the wrapper takes up the full height of the screen
+    background-color: var(--theme-bg); // Use the theme background color
+}
+
+//.bg-primary-light { background-color: rgba(var(--bs-primary-rgb), 0.1); }
+//.bg-success-light { background-color: rgba(var(--bs-success-rgb), 0.1); }
+//.bg-danger-light  { background-color: rgba(var(--bs-danger-rgb), 0.1); }
+.text-primary { color: var(--bs-primary) !important; }
+.text-success { color: var(--bs-success) !important; }
+.text-danger  { color: var(--bs-danger) !important; }
